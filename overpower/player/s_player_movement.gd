@@ -45,7 +45,7 @@ func process(entities: Array[Entity], _components: Array, dt: float) -> void:
 		var c_ground_speed := entity.get_component(C_GroundSpeed) as C_GroundSpeed
 		var c_jump_speed := entity.get_component(C_JumpSpeed) as C_JumpSpeed
 		
-		c_player.wish_dir = Vector3(input_dir.x, 0.0, input_dir.y) * c_ground_speed.speed
+		c_player.wish_dir = body.global_basis * Vector3(input_dir.x, 0.0, input_dir.y) * c_ground_speed.speed
 		if body.is_on_floor():
 			if Input.is_action_pressed("jump"):
 				body.velocity.y = c_jump_speed.speed

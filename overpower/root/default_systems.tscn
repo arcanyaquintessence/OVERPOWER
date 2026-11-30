@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://ddbajloqtacfb"]
+
+[ext_resource type="Script" uid="uid://b3vi2ingux88g" path="res://addons/gecs/lib/system_group.gd" id="1_gdjvl"]
+[ext_resource type="Script" uid="uid://bn7pftln0qw2x" path="res://overpower/player/s_player_input.gd" id="2_f6hiw"]
+[ext_resource type="Script" uid="uid://comrtfwodivtx" path="res://overpower/health/s_health.gd" id="3_xtakc"]
+[ext_resource type="Script" uid="uid://16f377ic4bfi" path="res://overpower/player/s_player_movement.gd" id="4_x6mwb"]
+[ext_resource type="Script" uid="uid://b56xuoi2ubaqk" path="res://overpower/cleanup/s_cleanup.gd" id="5_xtakc"]
+
+[node name="DefaultSystems" type="Node" unique_id=1703735983]
+
+[node name="first" type="Node" parent="." unique_id=1191394533]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="input" type="Node" parent="." unique_id=1367951631]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="PlayerInputSystem" type="Node" parent="input" unique_id=445217314]
+script = ExtResource("2_f6hiw")
+metadata/_custom_type_script = "uid://bn7pftln0qw2x"
+
+[node name="gameplay" type="Node" parent="." unique_id=953740767]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="HealthSystem" type="Node" parent="gameplay" unique_id=560957730]
+script = ExtResource("3_xtakc")
+group = &"gameplay"
+metadata/_custom_type_script = "uid://comrtfwodivtx"
+
+[node name="physics" type="Node" parent="." unique_id=842758452]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="PlayerMovementSystem" type="Node" parent="physics" unique_id=1179335160]
+script = ExtResource("4_x6mwb")
+metadata/_custom_type_script = "uid://16f377ic4bfi"
+
+[node name="ui" type="Node" parent="." unique_id=73336602]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="debug" type="Node" parent="." unique_id=1927157419]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="last" type="Node" parent="." unique_id=1238333605]
+script = ExtResource("1_gdjvl")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="CleanupSystem" type="Node" parent="last" unique_id=1056521233]
+script = ExtResource("5_xtakc")
+group = &"last"
+metadata/_custom_type_script = "uid://b56xuoi2ubaqk"

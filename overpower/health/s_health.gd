@@ -1,5 +1,5 @@
 extends System
-class_name S_Health
+class_name HealthSystem
 
 func query() -> QueryBuilder:
 	return q.with_all([C_Health])
