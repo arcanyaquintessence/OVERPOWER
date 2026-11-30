@@ -4,7 +4,7 @@ const PORT:int = 255
 const MAX_CLIENTS:int = 8
 const ADDRESS:String = "localhost"
 
-const PLAYER = preload("res://overpower/player/e_player.tscn")
+const PLAYER = preload("res://overpower/entities/player/e_player.tscn")
 var connected = false
 
 @onready var multiplayer_menu: VBoxContainer = %MultiplayerMenu

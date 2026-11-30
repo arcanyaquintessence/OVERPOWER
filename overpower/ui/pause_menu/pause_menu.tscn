@@ -56,7 +56,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/Buttons/PauseMenuButton:offset_transform_rotation")
+tracks/2/path = NodePath("VBoxContainer/Buttons/Resume:offset_transform_rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -148,7 +148,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = false
-tracks/2/path = NodePath("VBoxContainer/Buttons/PauseMenuButton:offset_transform_rotation")
+tracks/2/path = NodePath("VBoxContainer/Buttons/Resume:offset_transform_rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -233,21 +233,27 @@ expand_mode = 5
 layout_mode = 2
 theme_override_constants/separation = 100
 
-[node name="PauseMenuButton" parent="VBoxContainer/Buttons" unique_id=242587336 instance=ExtResource("4_4c2w7")]
+[node name="Resume" parent="VBoxContainer/Buttons" unique_id=242587336 instance=ExtResource("4_4c2w7")]
 layout_mode = 2
 offset_transform_enabled = true
 
-[node name="PauseMenuButton2" parent="VBoxContainer/Buttons" unique_id=855032664 instance=ExtResource("4_4c2w7")]
+[node name="Settings" parent="VBoxContainer/Buttons" unique_id=855032664 instance=ExtResource("4_4c2w7")]
 layout_mode = 2
 
-[node name="Button" parent="VBoxContainer/Buttons/PauseMenuButton2" index="0" unique_id=855032664]
+[node name="Button" parent="VBoxContainer/Buttons/Settings" index="0" unique_id=855032664]
 text = "Settings"
 
-[node name="PauseMenuButton3" parent="VBoxContainer/Buttons" unique_id=1177489608 instance=ExtResource("4_4c2w7")]
+[node name="Host" parent="VBoxContainer/Buttons" unique_id=107602751 instance=ExtResource("4_4c2w7")]
 layout_mode = 2
 
-[node name="Button" parent="VBoxContainer/Buttons/PauseMenuButton3" index="0" unique_id=855032664]
-text = "Exit"
+[node name="Button" parent="VBoxContainer/Buttons/Host" index="0" unique_id=855032664]
+text = "Host"
+
+[node name="Quit" parent="VBoxContainer/Buttons" unique_id=1177489608 instance=ExtResource("4_4c2w7")]
+layout_mode = 2
+
+[node name="Button" parent="VBoxContainer/Buttons/Quit" index="0" unique_id=855032664]
+text = "Quit"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=234582265]
 layout_mode = 1
@@ -277,6 +283,12 @@ volume_db = 20.0
 stream = ExtResource("7_vgbfu")
 volume_db = 20.0
 
-[editable path="VBoxContainer/Buttons/PauseMenuButton"]
-[editable path="VBoxContainer/Buttons/PauseMenuButton2"]
-[editable path="VBoxContainer/Buttons/PauseMenuButton3"]
+[connection signal="pressed" from="VBoxContainer/Buttons/Resume/Button" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Buttons/Settings/Button" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Buttons/Host/Button" to="." method="_on_host_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Buttons/Quit/Button" to="." method="_on_quit_button_pressed"]
+
+[editable path="VBoxContainer/Buttons/Resume"]
+[editable path="VBoxContainer/Buttons/Settings"]
+[editable path="VBoxContainer/Buttons/Host"]
+[editable path="VBoxContainer/Buttons/Quit"]

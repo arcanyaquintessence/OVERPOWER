@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://ddbajloqtacfb"]
 
 [ext_resource type="Script" uid="uid://b3vi2ingux88g" path="res://addons/gecs/lib/system_group.gd" id="1_gdjvl"]
-[ext_resource type="Script" uid="uid://bn7pftln0qw2x" path="res://overpower/player/s_player_input.gd" id="2_f6hiw"]
-[ext_resource type="Script" uid="uid://comrtfwodivtx" path="res://overpower/health/s_health.gd" id="3_xtakc"]
-[ext_resource type="Script" uid="uid://16f377ic4bfi" path="res://overpower/player/s_player_movement.gd" id="4_x6mwb"]
-[ext_resource type="Script" uid="uid://b56xuoi2ubaqk" path="res://overpower/cleanup/s_cleanup.gd" id="5_xtakc"]
+[ext_resource type="Script" uid="uid://bn7pftln0qw2x" path="res://overpower/systems/player/s_input.gd" id="2_f6hiw"]
+[ext_resource type="Script" uid="uid://comrtfwodivtx" path="res://overpower/systems/s_health.gd" id="3_xtakc"]
+[ext_resource type="Script" uid="uid://c2v8j47qsdvcn" path="res://overpower/systems/s_movement.gd" id="5_x6mwb"]
+[ext_resource type="Script" uid="uid://b56xuoi2ubaqk" path="res://overpower/systems/s_cleanup.gd" id="5_xtakc"]
 
 [node name="DefaultSystems" type="Node" unique_id=1703735983]
 
@@ -16,7 +16,7 @@ metadata/_custom_type_script = "uid://b3vi2ingux88g"
 script = ExtResource("1_gdjvl")
 metadata/_custom_type_script = "uid://b3vi2ingux88g"
 
-[node name="PlayerInputSystem" type="Node" parent="input" unique_id=445217314]
+[node name="InputSystem" type="Node" parent="input" unique_id=1451950714]
 script = ExtResource("2_f6hiw")
 metadata/_custom_type_script = "uid://bn7pftln0qw2x"
 
@@ -33,9 +33,10 @@ metadata/_custom_type_script = "uid://comrtfwodivtx"
 script = ExtResource("1_gdjvl")
 metadata/_custom_type_script = "uid://b3vi2ingux88g"
 
-[node name="PlayerMovementSystem" type="Node" parent="physics" unique_id=1179335160]
-script = ExtResource("4_x6mwb")
-metadata/_custom_type_script = "uid://16f377ic4bfi"
+[node name="MovementSystem" type="Node" parent="physics" unique_id=777923143]
+script = ExtResource("5_x6mwb")
+group = &"physics"
+metadata/_custom_type_script = "uid://c2v8j47qsdvcn"
 
 [node name="ui" type="Node" parent="." unique_id=73336602]
 script = ExtResource("1_gdjvl")

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://iaay5bmsup8q"]
+
+[ext_resource type="Script" uid="uid://cwyh87g4u1ck0" path="res://overpower/server/newserver.gd" id="1_pksj7"]
+
+[node name="MultiplayerMenu" type="VBoxContainer" unique_id=1404793071]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 120.0
+offset_bottom = 111.0
+script = ExtResource("1_pksj7")
+
+[node name="IPInput" type="LineEdit" parent="." unique_id=1179061071]
+layout_mode = 2
+
+[node name="HostServer" type="Button" parent="." unique_id=1256649342]
+layout_mode = 2
+text = "host server"
+
+[node name="JoinServer" type="Button" parent="." unique_id=1234522392]
+layout_mode = 2
+text = "join server"
+
+[node name="Disconnect" type="Button" parent="." unique_id=1874071992]
+layout_mode = 2
+text = "disconnect"
+
+[node name="Status" type="Label" parent="." unique_id=656117025]
+layout_mode = 2

@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://l4qq7grfv8ly" path="res://overpower/root/root.gd" id="1_3ilhh"]
 [ext_resource type="PackedScene" uid="uid://cyhohalyb6pu3" path="res://overpower/environment/sky/sky.tscn" id="2_3ilhh"]
+[ext_resource type="Script" uid="uid://bgl2sgcf5f1rj" path="res://addons/gecs/network/network_session.gd" id="2_pf0c1"]
 [ext_resource type="Script" uid="uid://cdu5tlyk72uu4" path="res://addons/gecs/ecs/world.gd" id="2_tksp4"]
-[ext_resource type="PackedScene" uid="uid://dh8l57ef67rc0" path="res://overpower/player/e_player.tscn" id="3_aeego"]
 [ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="3_tksp4"]
 [ext_resource type="PackedScene" uid="uid://cld8l2hsr56d5" path="res://overpower/maps/test_map/test_map.tscn" id="4_vqrh7"]
 [ext_resource type="Script" uid="uid://d00ejbbeer0l1" path="res://overpower/environment/tree/tree.gd" id="5_xx2qm"]
@@ -51,6 +51,10 @@ stream_1/volume = -10.0
 [node name="Root" type="Node" unique_id=1874902670]
 script = ExtResource("1_3ilhh")
 
+[node name="NetworkSession" type="Node" parent="." unique_id=2103290393]
+script = ExtResource("2_pf0c1")
+metadata/_custom_type_script = "uid://bgl2sgcf5f1rj"
+
 [node name="World" type="Node" parent="." unique_id=920996375]
 script = ExtResource("2_tksp4")
 entity_nodes_root = NodePath("../Entities")
@@ -58,6 +62,8 @@ system_nodes_root = NodePath("../DefaultSystems")
 metadata/_custom_type_script = "uid://cdu5tlyk72uu4"
 
 [node name="DefaultSystems" parent="." unique_id=1703735983 instance=ExtResource("8_ffocv")]
+
+[node name="Entities" type="Node3D" parent="." unique_id=1536166993]
 
 [node name="Level" type="Node3D" parent="." unique_id=952923053]
 
@@ -70,10 +76,6 @@ script = ExtResource("5_xx2qm")
 mesh = SubResource("ArrayMesh_mpt3s")
 
 [node name="TestMap" parent="Level" unique_id=2022470389 instance=ExtResource("4_vqrh7")]
-
-[node name="Entities" type="Node3D" parent="." unique_id=1536166993]
-
-[node name="Player" parent="Entities" unique_id=806521731 instance=ExtResource("3_aeego")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=235870811]
 
@@ -99,7 +101,6 @@ mouse_behavior_recursive = 1
 
 [node name="MultiplayerMenu" type="VBoxContainer" parent="CanvasLayer" unique_id=2053909790]
 unique_name_in_owner = true
-visible = false
 offset_left = 10.0
 offset_top = 10.0
 offset_right = 120.0

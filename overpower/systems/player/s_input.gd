@@ -1,5 +1,5 @@
 extends System
-class_name PlayerInputSystem
+class_name InputSystem
 
 func setup():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
@@ -7,8 +7,12 @@ func setup():
 func sub_systems() -> Array[Array]:
 	return [
 		[
-			ECS.world.query.with_all([C_Player]).enabled(),
+			ECS.world.query.with_all([CN_LocalAuthority, C_Player]).enabled(),
 			camera_subsystem
+		],
+		[
+			ECS.world.query.with_all([CN_LocalAuthority, C_Player, C_Movement]).enabled(),
+			movement_subsystem
 		]
 	]
 	
@@ -27,3 +31,10 @@ func camera_subsystem(entities: Array[Entity], _components: Array, _dt: float) -
 				cam_arm.spring_length = clamp(cam_arm.spring_length - .5, c_player.min_zoom, c_player.max_zoom)
 			elif Input.is_action_pressed("zoom_out"):
 				cam_arm.spring_length = clamp(cam_arm.spring_length + .5, c_player.min_zoom, c_player.max_zoom)
+
+func movement_subsystem(entities: Array[Entity], _components: Array, _dt: float) -> void:
+	var input_dir := Input.get_vector("l", "r", "fw", "bw").normalized()
+	for entity:Player in entities:
+		var body := entity as Node as CharacterBody3D
+		var c_movement := entity.get_component(C_Movement) as C_Movement
+		c_movement.wish_dir = body.global_basis * Vector3(input_dir.x, 0.0, input_dir.y)

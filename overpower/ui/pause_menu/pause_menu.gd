@@ -5,6 +5,10 @@ extends Control
 @onready var pause_sfx: AudioStreamPlayer = $PauseSFX
 @onready var unpause_sfx: AudioStreamPlayer = $UnpauseSFX
 
+@onready var btn_resume: Control = $VBoxContainer/Buttons/Resume/Button
+@onready var btn_settings: Control = $VBoxContainer/Buttons/Settings/Button
+@onready var btn_exit: Control = $VBoxContainer/Buttons/Exit/Button
+
 var state:bool = false
 
 func _ready() -> void:
@@ -24,6 +28,7 @@ func toggle()->void:
 func update()->void:
 	var stream:AudioStreamSynchronized = soundtrack.stream
 	if state:
+		btn_resume.grab_focus(true)
 		stream.set_sync_stream_volume(0, -40)
 		stream.set_sync_stream_volume(1, -10)
 		anim_player.play("open")
@@ -33,3 +38,15 @@ func update()->void:
 		stream.set_sync_stream_volume(1, -40)
 		anim_player.play("close")
 		unpause_sfx.play()
+
+func _on_resume_button_pressed() -> void:
+	toggle()
+
+func _on_settings_button_pressed() -> void:
+	pass # Replace with function body.
+	
+func _on_host_button_pressed() -> void:
+	pass # Replace with function body.
+
+func _on_quit_button_pressed() -> void:
+	get_tree().quit()

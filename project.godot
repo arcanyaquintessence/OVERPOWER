@@ -33,6 +33,14 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/anthonyec.camera_preview/plugin.cfg", "res://addons/crabbyconsole/plugin.cfg", "res://addons/gecs/plugin.cfg")
 
+[file_customization]
+
+folder_colors={
+"res://addons/": "red",
+"res://core/": "gray",
+"res://overpower/": "yellow"
+}
+
 [gecs]
 
 settings/debug_mode=true
