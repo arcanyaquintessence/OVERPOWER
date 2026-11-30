@@ -16,6 +16,13 @@ func _ground_process(entity:Player, dt:float)->void:
 		accel = min(accel, true_speed)
 		body.velocity += accel * c_player.wish_dir
 		
+	var control = max(body.velocity.length(), c_ground_speed.deccel)
+	var drop = control * c_ground_speed.friction * dt
+	true_speed = max(body.velocity.length() - drop, 0.0)
+	if body.velocity.length() > 0:
+		true_speed /= body.velocity.length()
+	body.velocity *= true_speed
+		
 	var cam = entity.cam
 	c_player.headbob_time += dt * body.velocity.length()
 	cam.transform.origin = Vector3(
