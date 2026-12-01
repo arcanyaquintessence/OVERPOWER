@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b5ks3vm5ts3l2"]
 
 [ext_resource type="Shader" uid="uid://dy70djw4bxanj" path="res://overpower/vfx/ui_blur.gdshader" id="1_xtl1e"]
+[ext_resource type="Script" uid="uid://dxb7u7b8rpo03" path="res://overpower/server/serverlidstdssa.gd" id="2_vt4av"]
 [ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="2_vwdbg"]
-[ext_resource type="PackedScene" uid="uid://4u52vqcwa15" path="res://overpower/server/save_card.tscn" id="3_6k3r1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_35p3i"]
 shader = ExtResource("1_xtl1e")
@@ -89,6 +89,7 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
+script = ExtResource("2_vt4av")
 
 [node name="Border" type="Panel" parent="." unique_id=91959558]
 material = SubResource("ShaderMaterial_mb1pa")
@@ -148,87 +149,6 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 columns = 3
-
-[node name="SaveCard" parent="HBoxContainer/ScrollContainer/Saves" unique_id=79942980 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard2" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1731342354 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard3" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1883791326 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard4" parent="HBoxContainer/ScrollContainer/Saves" unique_id=446779681 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard5" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1548021823 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard6" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1771783907 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard7" parent="HBoxContainer/ScrollContainer/Saves" unique_id=58360640 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard8" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1663403236 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard9" parent="HBoxContainer/ScrollContainer/Saves" unique_id=12807010 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard10" parent="HBoxContainer/ScrollContainer/Saves" unique_id=269521268 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard11" parent="HBoxContainer/ScrollContainer/Saves" unique_id=269250020 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard12" parent="HBoxContainer/ScrollContainer/Saves" unique_id=908250820 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard13" parent="HBoxContainer/ScrollContainer/Saves" unique_id=370229522 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard14" parent="HBoxContainer/ScrollContainer/Saves" unique_id=482117172 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard15" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1235219078 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard16" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1663441690 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard17" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1776749489 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard18" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1053386979 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard19" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1553737550 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard20" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1603033302 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard21" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1156493723 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard22" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1324935769 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard23" parent="HBoxContainer/ScrollContainer/Saves" unique_id=990545019 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard24" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1313235053 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard25" parent="HBoxContainer/ScrollContainer/Saves" unique_id=819738035 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard26" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1056623246 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
-
-[node name="SaveCard27" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1285999656 instance=ExtResource("3_6k3r1")]
-layout_mode = 2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=178851343]
 root_node = NodePath("../HBoxContainer/ScrollContainer/Saves")
