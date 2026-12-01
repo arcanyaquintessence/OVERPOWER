@@ -15,11 +15,12 @@ corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
 
 [node name="SaveCard" type="Control" unique_id=79942980]
-custom_minimum_size = Vector2(0, 240)
+custom_minimum_size = Vector2(292, 275)
+custom_maximum_size = Vector2(292, 275)
 layout_mode = 3
 anchors_preset = 0
-offset_right = 287.0
-offset_bottom = 240.0
+offset_right = 40.0
+offset_bottom = 40.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
@@ -56,6 +57,7 @@ texture = ExtResource("1_nlbo2")
 expand_mode = 1
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=126025936]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/outline_size = 16
 theme_override_font_sizes/font_size = 24
@@ -63,6 +65,7 @@ text = "Very Very Cool Server"
 horizontal_alignment = 1
 
 [node name="Description" type="Label" parent="VBoxContainer" unique_id=1156355482]
+unique_name_in_owner = true
 layout_mode = 2
 text = "pls pls pls join"
 horizontal_alignment = 1
@@ -74,17 +77,20 @@ layout_mode = 2
 layout_mode = 2
 alignment = 1
 
-[node name="Button" type="Button" parent="VBoxContainer/Buttons" unique_id=1746149751]
+[node name="Join" type="Button" parent="VBoxContainer/Buttons" unique_id=1746149751]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Join"
 
-[node name="Button2" type="Button" parent="VBoxContainer/Buttons" unique_id=903464021]
+[node name="Edit" type="Button" parent="VBoxContainer/Buttons" unique_id=903464021]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Edit"
 
-[node name="Button3" type="Button" parent="VBoxContainer/Buttons" unique_id=1248847936]
+[node name="Delete" type="Button" parent="VBoxContainer/Buttons" unique_id=1248847936]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Delete"
