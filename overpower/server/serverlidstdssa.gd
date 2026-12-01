@@ -51,7 +51,10 @@ func load_servers()->void:
 		
 func render_server(server:Dictionary)->void:
 	var card = SERVER_CARD.instantiate()
-	print(server)
+	for key in server.keys():
+		print(key)
+		print(server[key])
+		
 	(card.get_node("%Delete") as Button).button_down.connect(func()->void:
 		card.queue_free()
 		servers.erase(server)

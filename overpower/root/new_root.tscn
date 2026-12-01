@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://mptus8fm4d3o"]
+
+[ext_resource type="Material" uid="uid://bd5yaf3dkaaxy" path="res://overpower/ui/ui_blur.tres" id="1_a0ddp"]
+[ext_resource type="PackedScene" uid="uid://cld8l2hsr56d5" path="res://overpower/maps/test_map/test_map.tscn" id="1_ay5no"]
+[ext_resource type="PackedScene" uid="uid://cyhohalyb6pu3" path="res://overpower/environment/sky/sky.tscn" id="1_n1452"]
+[ext_resource type="PackedScene" uid="uid://b5ks3vm5ts3l2" path="res://overpower/server/b.tscn" id="4_meb4e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n1452"]
+bg_color = Color(0, 0, 0, 0.49019608)
+
+[node name="NewRoot" type="Node" unique_id=63755085]
+
+[node name="Sky" parent="." unique_id=1754647677 instance=ExtResource("1_n1452")]
+
+[node name="TestMap" parent="." unique_id=2022470389 instance=ExtResource("1_ay5no")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=492917349]
+
+[node name="Background" type="Panel" parent="CanvasLayer" unique_id=1056638254]
+z_index = -100
+material = ExtResource("1_a0ddp")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n1452")
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=845301385]
+layout_mode = 3
+anchor_left = 0.025
+anchor_top = 0.025
+anchor_right = 0.975
+anchor_bottom = 0.975
+
+[node name="ServerList" parent="CanvasLayer/Control" unique_id=1754854399 instance=ExtResource("4_meb4e")]
+layout_mode = 1
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1978990291]
+transform = Transform3D(1, 0, 0, 0, 0.9238795, -0.38268346, 0, 0.38268346, 0.9238795, 1, -2, 12)

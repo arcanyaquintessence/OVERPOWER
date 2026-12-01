@@ -1,34 +1,9 @@
 [gd_scene format=3 uid="uid://b5ks3vm5ts3l2"]
 
-[ext_resource type="Shader" uid="uid://dy70djw4bxanj" path="res://overpower/vfx/ui_blur.gdshader" id="1_xtl1e"]
 [ext_resource type="Script" uid="uid://dxb7u7b8rpo03" path="res://overpower/server/serverlidstdssa.gd" id="2_vt4av"]
-[ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="2_vwdbg"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_35p3i"]
-shader = ExtResource("1_xtl1e")
-shader_parameter/lod = 3.5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_35p3i"]
 bg_color = Color(0, 0, 0, 0.49019608)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mb1pa"]
-shader = ExtResource("2_vwdbg")
-shader_parameter/wave_frequency = 10.0
-shader_parameter/wave_speed = 4.0
-shader_parameter/wave_amplitude = 0.005
-shader_parameter/border_px = 1.0
-shader_parameter/speed = 0.9
-shader_parameter/glow_intensity = 1.0
-shader_parameter/opacity = 0.5
-shader_parameter/fading = 1.0
-shader_parameter/node_size = Vector2(64, 64)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_whrjx"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
 corner_radius_top_left = 16
 corner_radius_top_right = 16
 corner_radius_bottom_right = 16
@@ -79,28 +54,14 @@ _data = {
 }
 
 [node name="ServerList" type="Panel" unique_id=1754854399]
-material = SubResource("ShaderMaterial_35p3i")
-anchors_preset = -1
-anchor_left = 0.05
-anchor_top = 0.05
-anchor_right = 0.95
-anchor_bottom = 0.95
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset_ratio = Vector2(0.5, 0.5)
-theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
-script = ExtResource("2_vt4av")
-
-[node name="Border" type="Panel" parent="." unique_id=91959558]
-material = SubResource("ShaderMaterial_mb1pa")
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_whrjx")
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
+script = ExtResource("2_vt4av")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=684803290]
 layout_mode = 1
@@ -126,15 +87,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 128
-alignment = 1
 
 [node name="Create" type="Button" parent="HBoxContainer/Panel/VBoxContainer" unique_id=193549188]
 layout_mode = 2
-text = "New World"
-
-[node name="Back" type="Button" parent="HBoxContainer/Panel/VBoxContainer" unique_id=1672492489]
-layout_mode = 2
-text = "Back"
+theme_override_font_sizes/font_size = 40
+text = "New"
 
 [node name="VSeparator" type="VSeparator" parent="HBoxContainer" unique_id=2038453871]
 layout_mode = 2

@@ -4,15 +4,11 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlbo2"]
 bg_color = Color(0, 0, 0, 0.49019608)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
 border_color = Color(1, 1, 1, 1)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
 
 [node name="SaveCard" type="Control" unique_id=79942980]
 custom_minimum_size = Vector2(292, 275)

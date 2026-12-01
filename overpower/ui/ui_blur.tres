@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bd5yaf3dkaaxy"]
+
+[ext_resource type="Shader" uid="uid://dy70djw4bxanj" path="res://overpower/vfx/ui_blur.gdshader" id="1_k7vau"]
+
+[resource]
+shader = ExtResource("1_k7vau")
+shader_parameter/lod = 1.5000000712500001
