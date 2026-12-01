@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://4u52vqcwa15"]
+
+[ext_resource type="Texture2D" uid="uid://dnxtb3chlol6x" path="res://core/imgs/icon.png" id="1_nlbo2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlbo2"]
+bg_color = Color(0, 0, 0, 0.49019608)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="SaveCard" type="Control" unique_id=79942980]
+custom_minimum_size = Vector2(0, 240)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 287.0
+offset_bottom = 240.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Background" type="Panel" parent="." unique_id=1239446653]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlbo2")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1915418911]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.025
+anchor_right = 0.95
+anchor_bottom = 0.975
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 17
+size_flags_vertical = 3
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer" unique_id=1189271246]
+layout_mode = 2
+size_flags_vertical = 3
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/AspectRatioContainer" unique_id=1135810873]
+layout_mode = 2
+texture = ExtResource("1_nlbo2")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=126025936]
+layout_mode = 2
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 24
+text = "Very Very Cool Server"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="VBoxContainer" unique_id=1156355482]
+layout_mode = 2
+text = "pls pls pls join"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer" unique_id=979984680]
+layout_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="VBoxContainer" unique_id=1585527473]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer/Buttons" unique_id=1746149751]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Join"
+
+[node name="Button2" type="Button" parent="VBoxContainer/Buttons" unique_id=903464021]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Edit"
+
+[node name="Button3" type="Button" parent="VBoxContainer/Buttons" unique_id=1248847936]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Delete"

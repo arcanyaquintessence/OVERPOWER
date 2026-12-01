@@ -1,12 +1,40 @@
 [gd_scene format=3 uid="uid://b5ks3vm5ts3l2"]
 
 [ext_resource type="Shader" uid="uid://dy70djw4bxanj" path="res://overpower/vfx/ui_blur.gdshader" id="1_xtl1e"]
+[ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="2_vwdbg"]
+[ext_resource type="PackedScene" uid="uid://4u52vqcwa15" path="res://overpower/server/save_card.tscn" id="3_6k3r1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_35p3i"]
 shader = ExtResource("1_xtl1e")
 shader_parameter/lod = 3.5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_35p3i"]
+bg_color = Color(0, 0, 0, 0.49019608)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mb1pa"]
+shader = ExtResource("2_vwdbg")
+shader_parameter/wave_frequency = 10.0
+shader_parameter/wave_speed = 4.0
+shader_parameter/wave_amplitude = 0.005
+shader_parameter/border_px = 1.0
+shader_parameter/speed = 0.9
+shader_parameter/glow_intensity = 1.0
+shader_parameter/opacity = 0.5
+shader_parameter/fading = 1.0
+shader_parameter/node_size = Vector2(64, 64)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_whrjx"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6k3r1"]
 bg_color = Color(0, 0, 0, 0.49019608)
 corner_radius_top_left = 16
 corner_radius_top_right = 16
@@ -50,26 +78,158 @@ _data = {
 &"open": SubResource("Animation_vwdbg")
 }
 
-[node name="Panel" type="Panel" unique_id=1754854399]
+[node name="ServerList" type="Panel" unique_id=1754854399]
 material = SubResource("ShaderMaterial_35p3i")
 anchors_preset = -1
-anchor_left = 0.1
-anchor_top = 0.1
-anchor_right = 0.9
-anchor_bottom = 0.9
+anchor_left = 0.05
+anchor_top = 0.05
+anchor_right = 0.95
+anchor_bottom = 0.95
 grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
 
-[node name="HFlowContainer" type="HFlowContainer" parent="." unique_id=1017805312]
+[node name="Border" type="Panel" parent="." unique_id=91959558]
+material = SubResource("ShaderMaterial_mb1pa")
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_whrjx")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=684803290]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.025
+anchor_top = 0.025
+anchor_right = 0.975
+anchor_bottom = 0.975
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="HBoxContainer" unique_id=882827411]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.1
+theme_override_styles/panel = SubResource("StyleBoxFlat_6k3r1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Panel" unique_id=321992529]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 128
+alignment = 1
+
+[node name="Button" type="Button" parent="HBoxContainer/Panel/VBoxContainer" unique_id=193549188]
+layout_mode = 2
+text = "New World"
+
+[node name="Button2" type="Button" parent="HBoxContainer/Panel/VBoxContainer" unique_id=1672492489]
+layout_mode = 2
+text = "Back"
+
+[node name="VSeparator" type="VSeparator" parent="HBoxContainer" unique_id=2038453871]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer" unique_id=1578565300]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+
+[node name="Saves" type="GridContainer" parent="HBoxContainer/ScrollContainer" unique_id=1557110006]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 3
+
+[node name="SaveCard" parent="HBoxContainer/ScrollContainer/Saves" unique_id=79942980 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard2" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1731342354 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard3" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1883791326 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard4" parent="HBoxContainer/ScrollContainer/Saves" unique_id=446779681 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard5" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1548021823 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard6" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1771783907 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard7" parent="HBoxContainer/ScrollContainer/Saves" unique_id=58360640 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard8" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1663403236 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard9" parent="HBoxContainer/ScrollContainer/Saves" unique_id=12807010 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard10" parent="HBoxContainer/ScrollContainer/Saves" unique_id=269521268 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard11" parent="HBoxContainer/ScrollContainer/Saves" unique_id=269250020 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard12" parent="HBoxContainer/ScrollContainer/Saves" unique_id=908250820 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard13" parent="HBoxContainer/ScrollContainer/Saves" unique_id=370229522 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard14" parent="HBoxContainer/ScrollContainer/Saves" unique_id=482117172 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard15" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1235219078 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard16" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1663441690 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard17" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1776749489 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard18" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1053386979 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard19" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1553737550 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard20" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1603033302 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard21" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1156493723 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard22" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1324935769 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard23" parent="HBoxContainer/ScrollContainer/Saves" unique_id=990545019 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard24" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1313235053 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard25" parent="HBoxContainer/ScrollContainer/Saves" unique_id=819738035 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard26" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1056623246 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
+
+[node name="SaveCard27" parent="HBoxContainer/ScrollContainer/Saves" unique_id=1285999656 instance=ExtResource("3_6k3r1")]
+layout_mode = 2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=178851343]
-root_node = NodePath("../HFlowContainer")
+root_node = NodePath("../HBoxContainer/ScrollContainer/Saves")
 libraries/ = SubResource("AnimationLibrary_6k3r1")
