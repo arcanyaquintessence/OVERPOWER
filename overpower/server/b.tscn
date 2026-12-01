@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b5ks3vm5ts3l2"]
 
 [ext_resource type="Shader" uid="uid://dy70djw4bxanj" path="res://overpower/vfx/ui_blur.gdshader" id="1_xtl1e"]
+[ext_resource type="Script" uid="uid://dxb7u7b8rpo03" path="res://overpower/server/serverlidstdssa.gd" id="2_vt4av"]
 [ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="2_vwdbg"]
 [ext_resource type="PackedScene" uid="uid://4u52vqcwa15" path="res://overpower/server/save_card.tscn" id="3_6k3r1"]
 
@@ -89,6 +90,7 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
+script = ExtResource("2_vt4av")
 
 [node name="Border" type="Panel" parent="." unique_id=91959558]
 material = SubResource("ShaderMaterial_mb1pa")
