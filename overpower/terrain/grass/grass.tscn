@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cso3ijcotx5sd"]
+
+[ext_resource type="ArrayMesh" uid="uid://b2drtcggamrk8" path="res://overpower/terrain/grass/grass.res" id="1_f06tp"]
+
+[node name="Grass" type="MeshInstance3D" unique_id=2108709096]
+mesh = ExtResource("1_f06tp")
