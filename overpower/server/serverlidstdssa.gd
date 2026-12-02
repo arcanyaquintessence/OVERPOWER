@@ -31,6 +31,7 @@ func refresh_servers_file()->void:
 	
 func save_server(server:Dictionary)->void:
 	var f = FileAccess.open("user://servers.json", FileAccess.READ_WRITE)
+	if not f: f = FileAccess.open("user://servers.json", FileAccess.WRITE)
 	var json_string = JSON.stringify(server, "", false)
 	f.seek_end()
 	f.store_line(json_string)
