@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://mptus8fm4d3o"]
 
-[ext_resource type="PackedScene" uid="uid://cyhohalyb6pu3" path="res://overpower/environment/sky/sky.tscn" id="1_t0psa"]
+[ext_resource type="PackedScene" uid="uid://cyhohalyb6pu3" path="res://overpower/world/sky/sky.tscn" id="1_t0psa"]
 [ext_resource type="PackedScene" uid="uid://cld8l2hsr56d5" path="res://overpower/maps/test_map/test_map.tscn" id="2_2pnn2"]
 [ext_resource type="Material" uid="uid://bd5yaf3dkaaxy" path="res://overpower/ui/ui_blur.tres" id="3_bu0pf"]
 [ext_resource type="PackedScene" uid="uid://b5ks3vm5ts3l2" path="res://overpower/server/b.tscn" id="4_lason"]

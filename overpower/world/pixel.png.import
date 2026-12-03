@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3k2plep784oq"
-path="res://.godot/imported/pixel.png-d9bd59250f3ca0b80f44c0014915ebeb.ctex"
+path="res://.godot/imported/pixel.png-2af1770e6f79430f20d621e8fefe375c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://overpower/terrain/pixel.png"
-dest_files=["res://.godot/imported/pixel.png-d9bd59250f3ca0b80f44c0014915ebeb.ctex"]
+source_file="res://overpower/world/pixel.png"
+dest_files=["res://.godot/imported/pixel.png-2af1770e6f79430f20d621e8fefe375c.ctex"]
 
 [params]
 

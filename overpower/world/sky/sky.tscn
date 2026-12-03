@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cyhohalyb6pu3"]
 
-[ext_resource type="Shader" uid="uid://c13g65n60iv5y" path="res://overpower/environment/sky/sky.gdshader" id="1_r8jkj"]
-[ext_resource type="Texture2D" uid="uid://cnnkohej1m02m" path="res://overpower/environment/sky/shooting_star_sampler.png" id="2_2b78w"]
+[ext_resource type="Shader" uid="uid://c13g65n60iv5y" path="res://overpower/world/sky/sky.gdshader" id="1_r8jkj"]
+[ext_resource type="Texture2D" uid="uid://cnnkohej1m02m" path="res://overpower/world/sky/shooting_star_sampler.png" id="2_2b78w"]
 
 [sub_resource type="Gradient" id="Gradient_703rt"]
 offsets = PackedFloat32Array(0.48, 0.6)

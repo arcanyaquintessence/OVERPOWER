@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cf5kpsh68cby0"
-path.s3tc="res://.godot/imported/leaves.png-2fcae995e0deee510ce8f80ae632c031.s3tc.ctex"
+uid="uid://cnnkohej1m02m"
+path.s3tc="res://.godot/imported/shooting_star_sampler.png-a35fc90e25dfa8047be5d9fc52f25840.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://overpower/environment/tree/leaves.png"
-dest_files=["res://.godot/imported/leaves.png-2fcae995e0deee510ce8f80ae632c031.s3tc.ctex"]
+source_file="res://overpower/world/sky/shooting_star_sampler.png"
+dest_files=["res://.godot/imported/shooting_star_sampler.png-a35fc90e25dfa8047be5d9fc52f25840.s3tc.ctex"]
 
 [params]
 

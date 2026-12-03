@@ -1,6 +1,6 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://cgk4glwmc4vk2"]
 
-[ext_resource type="Shader" uid="uid://biawd3fhk5weg" path="res://overpower/terrain/water/water.gdshader" id="1_wo53d"]
+[ext_resource type="Shader" uid="uid://biawd3fhk5weg" path="res://overpower/world/water/water.gdshader" id="1_wo53d"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_m6kh4"]
 noise_type = 2

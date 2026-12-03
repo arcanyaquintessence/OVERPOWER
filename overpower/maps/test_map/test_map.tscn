@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cld8l2hsr56d5"]
 
 [ext_resource type="Texture2D" uid="uid://dqksm8gcbdvbw" path="res://overpower/maps/test_map/tile.png" id="1_dp1ye"]
-[ext_resource type="ArrayMesh" uid="uid://b2drtcggamrk8" path="res://overpower/terrain/grass/grass.res" id="2_x1smq"]
-[ext_resource type="ArrayMesh" uid="uid://ds2s8gqcav84l" path="res://overpower/environment/tree/trunk.res" id="3_5e227"]
-[ext_resource type="QuadMesh" uid="uid://edv2rcfke81s" path="res://overpower/environment/tree/leaves.tres" id="4_gav6t"]
+[ext_resource type="ArrayMesh" uid="uid://b2drtcggamrk8" path="res://overpower/world/grass/grass.res" id="2_x1smq"]
+[ext_resource type="ArrayMesh" uid="uid://ds2s8gqcav84l" path="res://overpower/world/tree/trunk.res" id="3_5e227"]
+[ext_resource type="QuadMesh" uid="uid://edv2rcfke81s" path="res://overpower/world/tree/leaves.tres" id="4_gav6t"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_tnv4i"]
 size = Vector3(200, 1, 200)

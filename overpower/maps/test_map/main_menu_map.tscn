@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cx2eeep7jvbcg"]
 
-[ext_resource type="ArrayMesh" uid="uid://b2drtcggamrk8" path="res://overpower/terrain/grass/grass.res" id="2_ijl27"]
-[ext_resource type="ArrayMesh" uid="uid://ds2s8gqcav84l" path="res://overpower/environment/tree/trunk.res" id="3_msixo"]
-[ext_resource type="Shader" uid="uid://cyan0a0pwbg17" path="res://overpower/environment/tree/leaves.gdshader" id="4_eska0"]
-[ext_resource type="Texture2D" uid="uid://cf5kpsh68cby0" path="res://overpower/environment/tree/leaves.png" id="5_p5x8v"]
+[ext_resource type="ArrayMesh" uid="uid://b2drtcggamrk8" path="res://overpower/world/grass/grass.res" id="2_ijl27"]
+[ext_resource type="ArrayMesh" uid="uid://ds2s8gqcav84l" path="res://overpower/world/tree/trunk.res" id="3_msixo"]
+[ext_resource type="Shader" uid="uid://cyan0a0pwbg17" path="res://overpower/world/tree/leaves.gdshader" id="4_eska0"]
+[ext_resource type="Texture2D" uid="uid://cf5kpsh68cby0" path="res://overpower/world/tree/leaves.png" id="5_p5x8v"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_0r2t0"]
 size = Vector2(10, 10)
