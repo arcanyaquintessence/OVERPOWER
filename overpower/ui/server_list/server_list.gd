@@ -1,6 +1,6 @@
 extends Panel
 
-const SERVER_CARD = preload("res://overpower/server/server_card.tscn")
+const SERVER_CARD = preload("res://overpower/ui/server_list/server_card.tscn")
 
 @onready var server_grid: GridContainer = $HBoxContainer/ScrollContainer/ServerGrid
 

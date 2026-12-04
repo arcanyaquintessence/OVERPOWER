@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5ks3vm5ts3l2"]
 
-[ext_resource type="Script" uid="uid://dxb7u7b8rpo03" path="res://overpower/server/serverlidstdssa.gd" id="2_vt4av"]
+[ext_resource type="Script" uid="uid://dxb7u7b8rpo03" path="res://overpower/ui/server_list/server_list.gd" id="1_hbsqf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_35p3i"]
 bg_color = Color(0, 0, 0, 0.49019608)
@@ -33,7 +33,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_vwdbg"]
 resource_name = "open"
-length = 0.19999999999999998
+length = 0.2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -61,7 +61,7 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_styles/panel = SubResource("StyleBoxFlat_35p3i")
-script = ExtResource("2_vt4av")
+script = ExtResource("1_hbsqf")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=684803290]
 layout_mode = 1

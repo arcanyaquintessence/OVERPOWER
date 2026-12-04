@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://cdu5tlyk72uu4" path="res://addons/gecs/ecs/world.gd" id="2_tksp4"]
 [ext_resource type="Shader" uid="uid://def2nm057ygai" path="res://overpower/vfx/rainbow_border.gdshader" id="3_tksp4"]
 [ext_resource type="PackedScene" uid="uid://cld8l2hsr56d5" path="res://overpower/maps/test_map/test_map.tscn" id="4_vqrh7"]
-[ext_resource type="Script" uid="uid://d00ejbbeer0l1" path="res://overpower/world/tree/tree.gd" id="5_xx2qm"]
+[ext_resource type="Script" uid="uid://d00ejbbeer0l1" path="res://overpower/world/trees/tree.gd" id="5_xx2qm"]
 [ext_resource type="PackedScene" uid="uid://ddbajloqtacfb" path="res://overpower/root/default_systems.tscn" id="8_ffocv"]
 [ext_resource type="Shader" uid="uid://c31t3c4ymuu3j" path="res://overpower/vfx/transition.gdshader" id="9_jxavk"]
 [ext_resource type="PackedScene" uid="uid://cihtankx7tnvs" path="res://overpower/ui/pause_menu/pause_menu.tscn" id="10_jxavk"]
